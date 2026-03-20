@@ -1,35 +1,35 @@
-# Dashboard Supply Chain - Gestión de Compras
+# Supply Chain Dashboard - Purchase Management
 
-Dashboard desarrollado como proyecto del bootcamp de Data Analytics de Datahack (IBM).
-Analiza 117 órdenes de compra con 22 proveedores activos durante 2018.
-Monto comprometido total: $5.831.145. OTIF global: 87,6%.
+Dashboard developed as a final project for the Data Analytics Bootcamp at Datahack (IBM).
+Analyzes 117 purchase orders with 22 active suppliers throughout 2018.
+Total committed amount: $5,831,145. Global OTIF: 87.6%.
 
 ## Dataset
-Fuente: Base de datos del caso práctico Supply Chain (Datahack)
-Formato: Excel con 3 hojas: órdenes de compra (272 registros), proveedores (31) y productos (50).
-Incluye fechas de pedido y entrega, montos, cantidades y origen del proveedor por país.
+Source: Supply Chain case study database (Datahack)
+Format: Excel file with 3 sheets: purchase orders (272 records), suppliers (31), and products (50).
+Includes order and delivery dates, amounts, quantities, and supplier country of origin.
 
-## Herramientas
+## Tools
 - Power BI Desktop
-- Power Query para limpieza y modelado de datos
-- DAX para métricas OTIF, InFull, LeadTime y desviaciones
+- Power Query for data cleaning and modeling
+- DAX for OTIF, InFull, LeadTime, and deviation metrics
 
-## Páginas del dashboard
+## Dashboard Pages
 
-**Resumen Gestión de Compras:** KPIs principales, órdenes concluidas por mes, monto comprometido
-por mes y por producto, y mapa OTIF por país de origen del proveedor.
+**Purchase Management Overview:** main KPIs, completed orders by month, committed amount
+by month and by product, and OTIF map by supplier country of origin.
 
-**Resumen por Proveedores:** métricas OnTime, InFull y LeadTime por proveedor.
-Órdenes concluidas, en proceso y anuladas por proveedor.
+**Supplier Summary:** OnTime, InFull, and LeadTime metrics by supplier.
+Completed, in-progress, and canceled orders by supplier.
 
-**Resumen por Productos:** cantidad recibida por mes y por producto, órdenes concluidas
-y cantidad anulada por producto.
+**Product Summary:** quantity received by month and by product, completed orders,
+and canceled quantity by product.
 
-## Filtros globales
-Fecha, categoría, subcategoría, proveedor y producto.
+## Global Filters
+Date, category, subcategory, supplier, and product.
 
-## Capturas
+## Screenshots
 
-![Gestión de Compras](sc_gestion_compras.png)
-![Proveedores](sc_proveedores.png)
-![Productos](sc_productos.png)
+![Purchase Management](sc_gestion_compras.png)
+![Suppliers](sc_proveedores.png)
+![Products](sc_productos.png)
